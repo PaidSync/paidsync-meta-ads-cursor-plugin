@@ -1,6 +1,6 @@
 ---
 name: meta-ads-pixel-tracking
-description: Meta pixel and conversion tracking with PaidSync: check Meta pixel events, custom conversions and attribution for Facebook and Instagram ads, and find silent or missing purchase and lead events. Use for Meta pixel, Facebook pixel, conversion tracking or conversions API checks.
+description: "Meta pixel and conversion tracking with PaidSync: check Meta pixel events, custom conversions and attribution for Facebook and Instagram ads, and find silent or missing purchase and lead events. Use for Meta pixel, Facebook pixel, conversion tracking or conversions API checks."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

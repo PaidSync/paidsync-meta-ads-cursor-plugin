@@ -1,6 +1,6 @@
 ---
 name: meta-ads-lead-ads
-description: Meta lead ads with PaidSync: Facebook lead ads and Instagram lead forms, lead form setup, test leads, lead counts and cost per lead by campaign. Use for Meta lead ads, Facebook lead forms, lead generation campaigns or cost per lead.
+description: "Meta lead ads with PaidSync: Facebook lead ads and Instagram lead forms, lead form setup, test leads, lead counts and cost per lead by campaign. Use for Meta lead ads, Facebook lead forms, lead generation campaigns or cost per lead."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

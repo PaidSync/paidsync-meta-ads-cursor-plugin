@@ -1,6 +1,6 @@
 ---
 name: meta-ads-reporting
-description: Meta Ads reporting with PaidSync: Facebook ads and Instagram ads performance by campaign, ad set and ad, with breakdowns by placement, age, gender, country, device and time, ROAS, CPA and spend trends. Use for a Meta ads report, Facebook ads report or weekly paid social report.
+description: "Meta Ads reporting with PaidSync: Facebook ads and Instagram ads performance by campaign, ad set and ad, with breakdowns by placement, age, gender, country, device and time, ROAS, CPA and spend trends. Use for a Meta ads report, Facebook ads report or weekly paid social report."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

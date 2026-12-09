@@ -1,6 +1,6 @@
 ---
 name: meta-ads-creative-fatigue
-description: Meta Ads creative fatigue scan with PaidSync: compare frequency, CTR and cost per result across two 14-day windows for Facebook and Instagram ads, then pause tired ads or shift budget after a dry run and the user's yes. Use for creative fatigue, ad fatigue or which Meta ads are tired.
+description: "Meta Ads creative fatigue scan with PaidSync: compare frequency, CTR and cost per result across two 14-day windows for Facebook and Instagram ads, then pause tired ads or shift budget after a dry run and the user's yes. Use for creative fatigue, ad fatigue or which Meta ads are tired."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

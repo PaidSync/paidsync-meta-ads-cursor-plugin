@@ -1,6 +1,6 @@
 ---
 name: meta-ads-ad-copy
-description: Write Meta Ads ad copy with PaidSync: Facebook ads and Instagram ads primary text, headlines and descriptions, hooks and calls to action, based on the ads that already perform in the account. Use for Facebook ad copy, Instagram ad copy or new ad variations.
+description: "Write Meta Ads ad copy with PaidSync: Facebook ads and Instagram ads primary text, headlines and descriptions, hooks and calls to action, based on the ads that already perform in the account. Use for Facebook ad copy, Instagram ad copy or new ad variations."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

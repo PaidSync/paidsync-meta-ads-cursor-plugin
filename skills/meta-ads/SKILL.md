@@ -1,6 +1,6 @@
 ---
 name: meta-ads
-description: Meta Ads campaign management with PaidSync: Facebook ads and Instagram ads campaigns, ad sets, ads, audiences, placements, budgets, Meta pixel and creative performance, including Business Manager ad accounts. Use for anything on Meta Ads, Facebook ads, Instagram ads or Facebook Ads Manager.
+description: "Meta Ads campaign management with PaidSync: Facebook ads and Instagram ads campaigns, ad sets, ads, audiences, placements, budgets, Meta pixel and creative performance, including Business Manager ad accounts. Use for anything on Meta Ads, Facebook ads, Instagram ads or Facebook Ads Manager."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

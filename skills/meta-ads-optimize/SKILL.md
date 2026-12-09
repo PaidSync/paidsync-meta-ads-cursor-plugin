@@ -1,6 +1,6 @@
 ---
 name: meta-ads-optimize
-description: Optimize Meta Ads with PaidSync: shift budget to ad sets that convert, fix budget pacing, set spend guards and schedules, scale winners and pause losers on Facebook and Instagram ads, each change with before and after values. Use to optimize Meta ads ROAS, CPA or budgets.
+description: "Optimize Meta Ads with PaidSync: shift budget to ad sets that convert, fix budget pacing, set spend guards and schedules, scale winners and pause losers on Facebook and Instagram ads, each change with before and after values. Use to optimize Meta ads ROAS, CPA or budgets."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: meta-ads-audiences
-description: Meta Ads audiences with PaidSync: custom audiences, lookalike audiences, engagement audiences, customer list uploads, interest targeting and demographic targeting for Facebook and Instagram ads. Use for Meta audience building, lookalike audiences, interest targeting or retargeting.
+description: "Meta Ads audiences with PaidSync: custom audiences, lookalike audiences, engagement audiences, customer list uploads, interest targeting and demographic targeting for Facebook and Instagram ads. Use for Meta audience building, lookalike audiences, interest targeting or retargeting."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

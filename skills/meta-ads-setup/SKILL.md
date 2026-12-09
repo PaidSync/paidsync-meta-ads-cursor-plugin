@@ -1,6 +1,6 @@
 ---
 name: meta-ads-setup
-description: Connect Meta Ads to Cursor with PaidSync: sign in to the PaidSync Meta Ads MCP server, link Facebook ad accounts and Business Manager through Meta's OAuth, pick the ad account and answer PaidSync plan and support questions. Use for Meta Ads or Facebook ads setup or when no ad account is connected.
+description: "Connect Meta Ads to Cursor with PaidSync: sign in to the PaidSync Meta Ads MCP server, link Facebook ad accounts and Business Manager through Meta's OAuth, pick the ad account and answer PaidSync plan and support questions. Use for Meta Ads or Facebook ads setup or when no ad account is connected."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

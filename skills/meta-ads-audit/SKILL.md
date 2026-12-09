@@ -1,6 +1,6 @@
 ---
 name: meta-ads-audit
-description: Meta Ads audit with PaidSync: a Facebook ads audit of account status, Meta pixel events, campaign structure, delivery issues, creative, placements, audiences, budgets and recent changes, so every finding carries its numbers. Use for a Meta ads audit, Facebook ads audit or Instagram ads health check.
+description: "Meta Ads audit with PaidSync: a Facebook ads audit of account status, Meta pixel events, campaign structure, delivery issues, creative, placements, audiences, budgets and recent changes, so every finding carries its numbers. Use for a Meta ads audit, Facebook ads audit or Instagram ads health check."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: meta-ads-launch-campaign
-description: Launch a Meta Ads campaign with PaidSync: objective, budget (CBO or ad set budget), audience, placements, creative and Facebook and Instagram ads built paused as a draft the user approves. Use to create, set up or launch a Facebook ads or Instagram ads campaign.
+description: "Launch a Meta Ads campaign with PaidSync: objective, budget (CBO or ad set budget), audience, placements, creative and Facebook and Instagram ads built paused as a draft the user approves. Use to create, set up or launch a Facebook ads or Instagram ads campaign."
 compatibility: Needs the PaidSync Meta Ads MCP server at https://mcp.paidsync.ai/mcp/meta-ads with a Meta Ads account connected.
 metadata:
   publisher: PaidSync
